@@ -4,7 +4,7 @@
 
 Учебный командный проект по управлению разработкой корпоративного шлюза к языковым моделям. Команда спроектировала продукт, определила критерии приёмки и подготовила план выхода на рынок. Моя роль — руководитель проекта, Алексей Домбровский.
 
-**[Презентация проекта · 12 слайдов](presentation/llm-gateway.pptx)** · [Финансовая модель](finance/financial-model.xlsx) · [Устав проекта](planning/project-charter.docx)
+**[Смотреть 12 слайдов](#презентация)** · [Скачать PowerPoint](presentation/llm-gateway.pptx) · [Финансовая модель](finance/financial-model.xlsx) · [Устав проекта](planning/project-charter.docx)
 
 ## Задача
 
@@ -37,3 +37,28 @@
 | Финансы | [Финансовая модель в Excel](finance/financial-model.xlsx) |
 | Защита | [Иллюстрированная презентация](presentation/llm-gateway.pptx), [сценарий выступления на 8 минут](presentation/speaker-notes.docx) |
 
+## Презентация
+
+![Слайд 1. LLM Gateway](presentation/slides/slide-01.png)
+
+![Слайд 2. Проблема прямого доступа к моделям](presentation/slides/slide-02.png)
+
+![Слайд 3. Первые клиенты](presentation/slides/slide-03.png)
+
+![Слайд 4. Альтернативы на рынке](presentation/slides/slide-04.png)
+
+![Слайд 5. Как проходит запрос](presentation/slides/slide-05.png)
+
+![Слайд 6. Проверка защиты](presentation/slides/slide-06.png)
+
+![Слайд 7. План разработки](presentation/slides/slide-07.png)
+
+![Слайд 8. Продажи и пилоты](presentation/slides/slide-08.png)
+
+![Слайд 9. Риски проекта](presentation/slides/slide-09.png)
+
+![Слайд 10. Бюджет разработки](presentation/slides/slide-10.png)
+
+![Слайд 11. Модель выручки](presentation/slides/slide-11.png)
+
+![Слайд 12. Ценность для компании](presentation/slides/slide-12.png)
